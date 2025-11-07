@@ -1,0 +1,26 @@
+#Pedro{ 
+    border: 2px solid black;
+    display: flex; 
+    height: 75px;
+    max-width: 1200px;
+    justify-content:space-around;
+    align-items:center;
+    gap: 20px;
+    border-radius: 15px;
+}
+
+#navegacion-p{
+    position: relative;
+    gap: 35px;
+   
+    
+    
+
+}
+
+#Pedro a{
+    text-decoration: none;
+    margin-left: 30px;
+    
+
+}
